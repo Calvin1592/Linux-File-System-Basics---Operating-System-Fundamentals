@@ -27,3 +27,5 @@ To understand storage, I used commands like fdisk -l, df -h, and lsblk to analyz
 Finally, I reviewed system-level directories like /boot and /root, and examined running processes through /proc alongside the ps -e command.
 
 This lab strengthened my understanding of Linux filesystem structure, permissions, system logs, user management, and essential administrative commands.
+
+[Watch the Video] https://1drv.ms/v/c/4B0F9ECAC205FAB0/IQA9zZvnoNsfTaOcagqatdBfAZc_HpdU2zGbDOhkEqgtKUY?e=7FHvqL
